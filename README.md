@@ -9,7 +9,6 @@ A closed-loop PID centrifuge control system for Arduino, featuring Hall effect s
 - **16x4 LCD display** — Shows current state, target RPM, actual RPM, and time remaining
 - **Serial command interface** — Set parameters and control the motor via serial monitor
 - **Calibration mode** — PWM sweep to help characterize your motor
-- **Emergency stop** — Physical cancel button with hardware interrupt
 
 ## Hardware Requirements
 
@@ -20,7 +19,6 @@ A closed-loop PID centrifuge control system for Arduino, featuring Hall effect s
 | Hall Effect Sensor | Digital output (e.g., A3144) |
 | Magnets | 2× mounted on rotor |
 | LCD Display | 16x4 I2C (address 0x27) |
-| Cancel Button | Momentary push button |
 
 ## Wiring Diagram
 
